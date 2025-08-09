@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres
+    container_name: second-brain
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: ankush
+      POSTGRES_PASSWORD: ankush
+      POSTGRES_DB: secondbrain
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
